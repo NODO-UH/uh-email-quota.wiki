@@ -1,0 +1,1 @@
+email-quota-uh es un plugin para la consultar la capacidad de cuota consumida por cada usuario de correo.
